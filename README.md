@@ -2,7 +2,7 @@
 
 Handwriting-style school font by Marwa Said, drawn for classroom worksheets, tracing practice and playful print.
 
-**Version 3.000.** Licensed under the [SIL Open Font License 1.1](OFL.txt).
+**Version 3.002.** Licensed under the [SIL Open Font License 1.1](OFL.txt).
 
 ## Styles
 
@@ -18,7 +18,7 @@ Regular, Bold and Italic install together as one family named **Mero The Hero**.
 
 ## Character coverage
 
-Full **Google Fonts Latin Core** coverage in every font (314 glyphs):
+Full **Google Fonts Latin Core** coverage in every font (319 Latin Core codepoints):
 
 - Letters A-Z, a-z, digits 0-9.
 - Western and Central European accented letters, including `À-Å`, `Æ Ç Ð Ñ Ø Œ Þ ß`, the Central European sets (`Ă Ą Č Ď Đ Ę Ě Ğ Ģ Ħ Ī Į İ Ķ Ł Ń Ņ Ň Ō Ő Ŕ Ř Ś Ş Š Ș Ť Ţ Ț Ū Ů Ű Ų Ź Ż Ž` and lowercase), plus `Æ Œ ß ẞ Ð Þ` and `ı`.
@@ -32,10 +32,14 @@ All letter shapes are original lettering by Marwa Said. The added symbols and ac
 
 ## License
 
-[SIL Open Font License 1.1](OFL.txt), with Reserved Font Name "Mero The Hero". You may use, share, embed and modify the fonts; a modified version you redistribute must use a different name, and you may not sell the fonts on their own.
+[SIL Open Font License 1.1](OFL.txt), with no Reserved Font Name. You may use, share, embed and modify the fonts, and you may not sell the fonts on their own.
 
 ## Contact
 
 Marwa Said — Mero.the.hero.eg@gmail.com
 
 Repository: https://github.com/merotheheroeg-eg/mero-the-hero-font
+
+## Sources
+
+Editable UFO sources (zipped, `.ufoz`) are in `sources/`, one per font. They were generated from the shipped TTFs.
