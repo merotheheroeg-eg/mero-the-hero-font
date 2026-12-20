@@ -2,7 +2,9 @@
 
 Handwriting-style school font by Marwa Said, drawn for classroom worksheets, tracing practice and playful print.
 
-**Version 3.002.** Licensed under the [SIL Open Font License 1.1](OFL.txt).
+**Version 3.003.** Licensed under the [SIL Open Font License 1.1](OFL.txt).
+
+Version 3.003 revises lowercase `f` with a compact rounded hook and straight crossbar and lengthens lowercase `t` to the ascender line. These two letterforms were updated in all five fonts; other glyph outlines are unchanged.
 
 ## Styles
 
@@ -42,4 +44,4 @@ Repository: https://github.com/merotheheroeg-eg/mero-the-hero-font
 
 ## Sources
 
-Editable UFO sources (zipped, `.ufoz`) are in `sources/`, one per font. They were generated from the shipped TTFs.
+Editable UFO sources (zipped, `.ufoz`) are in `sources/`, one per font. The editable UFOs were reconstructed from the TTFs and include the kerning and naming data. Install `fontmake==3.12.2` and `ufo2ft==3.11.0`, then run `sh sources/build.sh` to build all five styles into `build/`. See [sources/README.txt](sources/README.txt).
